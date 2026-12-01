@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyNest – Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://picsum.photos/seed/studynest-logo/80/80" alt="StudyNest logo" class="logo">
+      <div>
+        <h1>StudyNest</h1>
+        <p class="tagline">Learn anything, anywhere, at your own pace.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#media">Multimedia</a></li>
+      <li><a href="#announcements">Announcements</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE LAYOUT: MAIN + SIDEBAR (CSS Grid) -->
+  <div class="page-layout">
+
+    <main>
+
+      <section id="home" class="hero">
+        <h2>Welcome to StudyNest</h2>
+        <p>StudyNest gives students one place to find course modules, study guides, video lessons and audio notes. Pick a subject below and start learning today.</p>
+        <p><a class="btn" href="#courses">Browse courses</a></p>
+      </section>
+
+      <section id="courses">
+        <h2>Popular Courses</h2>
+        <div class="card-grid">
+          <article class="card">
+            <img src="https://picsum.photos/seed/webdev/400/250" alt="Laptop showing web page code">
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS and the basics of building responsive websites.</p>
+            <a href="#">View course</a>
+          </article>
+          <article class="card">
+            <img src="https://picsum.photos/seed/maths/400/250" alt="Notebook with mathematics equations">
+            <h3>Mathematics</h3>
+            <p>Algebra, geometry and statistics explained with simple examples.</p>
+            <a href="#">View course</a>
+          </article>
+          <article class="card">
+            <img src="https://picsum.photos/seed/science/400/250" alt="Science laboratory equipment on a table">
+            <h3>General Science</h3>
+            <p>Explore physics, chemistry and biology through short lessons.</p>
+            <a href="#">View course</a>
+          </article>
+          <article class="card">
+            <img src="https://picsum.photos/seed/english/400/250" alt="Open books and a pen">
+            <h3>English Writing</h3>
+            <p>Improve grammar, essay writing and presentation skills.</p>
+            <a href="#">View course</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources">
+        <h2>Study Resources</h2>
+        <div class="resource-grid">
+          <article class="resource wide">
+            <h3>Study Materials</h3>
+            <ul>
+              <li><a href="#">Lecture notes (PDF)</a></li>
+              <li><a href="#">Practice worksheets</a></li>
+              <li><a href="#">Past exam papers</a></li>
+              <li><a href="#">Revision checklists</a></li>
+            </ul>
+          </article>
+          <article class="resource">
+            <h3>Tutorials</h3>
+            <ol>
+              <li>Create your first webpage</li>
+              <li>Style text with CSS</li>
+              <li>Build a layout with Flexbox</li>
+              <li>Build a layout with Grid</li>
+            </ol>
+          </article>
+          <article class="resource">
+            <h3>Useful Links</h3>
+            <ul>
+              <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+              <li><a href="https://www.khanacademy.org" target="_blank" rel="noopener">Khan Academy</a></li>
+              <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="media">
+        <h2>Multimedia Lessons</h2>
+
+        <figure>
+          <img src="https://picsum.photos/seed/classroom/800/400" alt="Students studying together in a classroom">
+          <figcaption>Figure 1: Group study sessions help students learn faster.</figcaption>
+        </figure>
+
+        <div class="media-row">
+          <div class="media-box">
+            <h3>Video Lesson</h3>
+            <video controls poster="https://picsum.photos/seed/video/640/360">
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm">
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+              Your browser does not support the video element.
+            </video>
+          </div>
+          <div class="media-box">
+            <h3>Audio Notes</h3>
+            <audio controls>
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <p>Listen to short revision notes while you travel or relax.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="announcements">
+        <h2>Announcements</h2>
+        <article class="notice">
+          <h3>New Semester Begins</h3>
+          <p>The new semester starts next Monday. Check your timetable and download your course materials.</p>
+        </article>
+        <article class="notice">
+          <h3>Library Hours Extended</h3>
+          <p>The library now stays open until 8 PM on weekdays during exam season.</p>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <section class="side-box">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#courses">All courses</a></li>
+          <li><a href="#resources">Download notes</a></li>
+          <li><a href="#media">Watch lessons</a></li>
+        </ul>
+      </section>
+      <section class="side-box">
+        <h2>Study Tips</h2>
+        <ul>
+          <li>Study in short 25-minute sessions.</li>
+          <li>Review notes the same day.</li>
+          <li>Take regular breaks.</li>
+          <li>Get enough sleep.</li>
+        </ul>
+      </section>
+      <section class="side-box">
+        <h2>Upcoming Dates</h2>
+        <ul>
+          <li>Assignment due: 10 Dec</li>
+          <li>Mid-term exam: 18 Dec</li>
+          <li>Holiday break: 25 Dec</li>
+        </ul>
+      </section>
+    </aside>
+
+  </div>
+
+  <!-- FOOTER (CSS Grid) -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section>
+        <h2>StudyNest</h2>
+        <p>Free learning resources for students.</p>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#media">Multimedia</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>Email: help@studynest.example</p>
+        <p>Biratnagar, Nepal</p>
+      </section>
+    </div>
+    <p class="copyright">&copy; 2026 StudyNest. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

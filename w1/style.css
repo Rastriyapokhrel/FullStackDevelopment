@@ -1,0 +1,213 @@
+/* ---------- Basic setup ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.5;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+audio,
+video {
+  width: 100%;
+}
+
+a {
+  color: #0056b3;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+/* ---------- Header (Flexbox) ---------- */
+.site-header {
+  background-color: #0056b3;
+  color: white;
+  padding: 15px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+/* ---------- Navigation (Flexbox) ---------- */
+.main-nav {
+  background-color: #333;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+
+.main-nav a:hover {
+  background-color: #0056b3;
+}
+
+/* ---------- Main + Sidebar (Grid) ---------- */
+.page-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 15px;
+}
+
+/* ---------- Boxes ---------- */
+.hero,
+.card,
+.resource,
+.media-box,
+.notice,
+.side-box,
+figure {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #0056b3;
+  color: white;
+  padding: 8px 15px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #003d80;
+}
+
+/* ---------- Course cards (Grid) ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.card:hover {
+  border-color: #0056b3;
+}
+
+/* ---------- Resources (Grid) ---------- */
+.resource-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+/* ---------- Multimedia ---------- */
+figcaption {
+  font-style: italic;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.media-row {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* ---------- Sidebar (Flexbox) ---------- */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ---------- Footer (Grid) ---------- */
+.site-footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+}
+
+.site-footer a {
+  color: white;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.copyright {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+/* ---------- Tablet (600px and up) ---------- */
+@media (min-width: 600px) {
+  .card-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .resource-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .resource.wide {
+    grid-column: span 2;
+  }
+
+  .media-row {
+    flex-direction: row;
+  }
+
+  .media-box {
+    flex: 1;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/* ---------- Desktop (992px and up) ---------- */
+@media (min-width: 992px) {
+  .page-layout {
+    grid-template-columns: 3fr 1fr;
+    align-items: start;
+  }
+
+  .resource-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .resource.wide {
+    grid-column: span 1;
+  }
+}
